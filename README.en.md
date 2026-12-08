@@ -104,7 +104,7 @@ interactive games in `HTML · CSS · JavaScript`.
 
 ### Additional courses
 
-- **Prompt Engineering and everyday AI** · several courses on using Generative AI for development and productivity
+- **Prompt Engineering and everyday AI** · DIO and Matera · several courses on using Generative AI for development and productivity
 
 ## 🌎 Languages
 

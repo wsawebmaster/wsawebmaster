@@ -143,7 +143,7 @@ jogos interativos em `HTML · CSS · JavaScript`.
 
 ### Cursos complementares
 
-- **Engenharia de Prompt e IA aplicada ao dia a dia** · diversos cursos sobre uso de IA Generativa no desenvolvimento e na produtividade
+- **Engenharia de Prompt e IA aplicada ao dia a dia** · DIO e Matera · diversos cursos sobre uso de IA Generativa no desenvolvimento e na produtividade
 
 ## 🌎 Idiomas
 
