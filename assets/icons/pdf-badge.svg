@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="28" viewBox="0 0 170 28">
+  <rect width="170" height="28" rx="3" fill="#111827"/>
+  <path fill="#E53935" d="M7 4h11l5 5v15H7z"/>
+  <path fill="#fff" d="M18 4v5h5z"/>
+  <text x="9" y="19" fill="#fff" font-family="Arial,sans-serif" font-size="5" font-weight="700">PDF</text>
+  <text x="31" y="18" fill="#fff" font-family="Verdana,Geneva,sans-serif" font-size="10" font-weight="700" letter-spacing=".5">CURRÍCULO PDF</text>
+</svg>
