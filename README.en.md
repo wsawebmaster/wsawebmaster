@@ -25,8 +25,8 @@ REST APIs and process automation, plus 13+ years in telecommunications working o
 projects for Vivo (Telefônica Brasil), first through contractors and later as a direct employee.
 
 I work with C#, Java, Node.js, PHP, Angular, TypeScript and SQL Server, PostgreSQL and
-MySQL databases, and I use Generative AI to speed up delivery, refactor legacy systems
-and raise code quality and test coverage.
+MySQL databases, and I use Generative AI daily, backed by several Prompt Engineering
+courses, to speed up delivery, refactor legacy systems and raise code quality and test coverage.
 
 My focus is turning manual processes into web systems and dashboards that deliver
 measurable gains in productivity and decision-making.
@@ -102,6 +102,10 @@ interactive games in `HTML · CSS · JavaScript`.
 - **Postgraduate in Full Stack Web Development** · Universidade Anhanguera Uniderp · 2021–2022
 - **Associate degree in Management Processes** · Universidade Pitágoras Unopar · 2019–2021
 
+### Additional courses
+
+- **Prompt Engineering and everyday AI** · several courses on using Generative AI for development and productivity
+
 ## 🌎 Languages
 
 - Portuguese — native
@@ -110,6 +114,6 @@ interactive games in `HTML · CSS · JavaScript`.
 
 ## 📚 Currently learning
 
-Go, Kubernetes, RabbitMQ, advanced cybersecurity, Big Data and testing.
+DevOps and DevSecOps, Go, Kubernetes, RabbitMQ, advanced cybersecurity, Big Data and testing.
 
 <img width="100%" alt="" src="./assets/footer-wave.svg"/>

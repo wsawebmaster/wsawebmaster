@@ -26,8 +26,9 @@ de atuação em telecomunicações em projetos da Vivo, primeiro por empresas te
 e depois com vínculo direto.
 
 Trabalho com C#, Java, Node.js, PHP, Angular, TypeScript e bancos de dados SQL Server,
-PostgreSQL e MySQL, e uso Inteligência Artificial Generativa para acelerar entregas,
-refatorar sistemas legados e elevar a qualidade e a cobertura de testes.
+PostgreSQL e MySQL, e uso Inteligência Artificial Generativa no dia a dia, com formação em
+diversos cursos de Engenharia de Prompt, para acelerar entregas, refatorar sistemas legados
+e elevar a qualidade e a cobertura de testes.
 
 Meu foco é transformar processos manuais em sistemas web e dashboards que geram resultado
 mensurável em produtividade e tomada de decisão.
@@ -140,6 +141,10 @@ jogos interativos em `HTML · CSS · JavaScript`.
 - **Pós-graduação em Desenvolvimento Web Full Stack** · Universidade Anhanguera Uniderp · 2021–2022
 - **Tecnólogo em Processos Gerenciais** · Universidade Pitágoras Unopar · 2019–2021
 
+### Cursos complementares
+
+- **Engenharia de Prompt e IA aplicada ao dia a dia** · diversos cursos sobre uso de IA Generativa no desenvolvimento e na produtividade
+
 ## 🌎 Idiomas
 
 - Inglês intermediário — B1
@@ -147,6 +152,6 @@ jogos interativos em `HTML · CSS · JavaScript`.
 
 ## 📚 Aprimorando
 
-Go, Kubernetes, RabbitMQ, cibersegurança avançada, Big Data e testes.
+DevOps e DevSecOps, Go, Kubernetes, RabbitMQ, cibersegurança avançada, Big Data e testes.
 
 <img width="100%" alt="" src="./assets/footer-wave.svg"/>
