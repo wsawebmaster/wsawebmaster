@@ -22,8 +22,7 @@
 
 Engenheiro de Software Full Stack com mais de 6 anos de experiência no desenvolvimento
 de sistemas corporativos, APIs REST e automação de processos, somados a mais de 13 anos
-de atuação em telecomunicações em projetos da Vivo, primeiro por empresas terceirizadas
-e depois com vínculo direto.
+em Telecomunicações, onde passei por empresas como Telemax, Icomon, GVT e Vivo.
 
 Trabalho com C#, Java, Node.js, PHP, Angular, TypeScript e bancos de dados SQL Server,
 PostgreSQL e MySQL, e uso Inteligência Artificial Generativa no dia a dia, com formação em

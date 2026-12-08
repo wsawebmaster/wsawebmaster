@@ -21,8 +21,7 @@
 ## 👋 About me
 
 Full Stack Software Engineer with 6+ years of experience building enterprise systems,
-REST APIs and process automation, plus 13+ years in telecommunications working on
-projects for Vivo (Telefônica Brasil), first through contractors and later as a direct employee.
+REST APIs and process automation, plus 13+ years in Telecommunications, working at companies such as Telemax, Icomon, GVT and Vivo.
 
 I work with C#, Java, Node.js, PHP, Angular, TypeScript and SQL Server, PostgreSQL and
 MySQL databases, and I use Generative AI daily, backed by several Prompt Engineering
