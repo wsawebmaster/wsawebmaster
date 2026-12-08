@@ -85,13 +85,15 @@ mensurável em produtividade e tomada de decisão.
 ## 🚀 Projetos em destaque
 
 - **[WaDelivery](https://wadelivery.com.br/)** — Plataforma de pedidos para delivery com cardápio digital, painel de operação e integração com WhatsApp.
+  `Next.js · C# · PostgreSQL`
 - **[DC Compressores](https://www.dccompressores.com.br/)** — Site institucional.
   `React · TypeScript · Vite`
 - **[Next.js Dashboard](https://github.com/wsawebmaster/nextjs-dashboard)** — Projeto de treinamento Impacta/Avanade com autenticação, clientes, faturas e rotas de API. [Ver demonstração](https://nextjs-dashboard-lime-zeta-45.vercel.app/) · dados demonstrativos.
   `Next.js · React · TypeScript · Vercel`
 - **[PHP Kart Race Challenge](https://github.com/wsawebmaster/php-KartRaceChallenge)** — Desafio prático de análise de logs de corrida, com processamento e apresentação de resultados.
   `PHP · MySQL · Docker`
-- **[Independiente F.C. 25](https://independientefc.vercel.app/)** — Protótipo de site institucional e central de partidas para clube de futebol, com dados demonstrativos.
+- **[Independiente F.C. 25](https://independientefc.vercel.app/)** — Protótipo de site institucional e central de partidas para clube de futebol, com dados demonstrativos, SEO com dados estruturados schema.org e conteúdo editável em JSON.
+  `Vite · JavaScript (ES Modules) · Tailwind CSS · Vercel`
 
 **Projetos de estudo (bootcamp DIO):**
 [Yu-Gi-Oh! Jo-ken-po Edition](https://github.com/wsawebmaster/js-yugioh) ([jogar](https://wsawebmaster.github.io/js-yugioh/)) ·
