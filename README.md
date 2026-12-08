@@ -21,13 +21,12 @@
 ## 👋 Sobre mim
 
 Engenheiro de Software Full Stack com mais de 6 anos de experiência no desenvolvimento
-de sistemas corporativos, APIs REST e automação de processos, somados a mais de 13 anos
-em Telecomunicações, onde passei por empresas como Telemax, Icomon, GVT e Vivo.
+de sistemas corporativos, APIs REST e automação de processos, além de sólida vivência em
+ambientes corporativos de telecomunicações (incluindo 10 anos na Vivo).
 
-Trabalho com C#, Java, Node.js, PHP, Angular, TypeScript e bancos de dados SQL Server,
-PostgreSQL e MySQL, e uso Inteligência Artificial Generativa no dia a dia, com formação em
-diversos cursos de Engenharia de Prompt, para acelerar entregas, refatorar sistemas legados
-e elevar a qualidade e a cobertura de testes.
+Trabalho com C# (.NET), Java, Node.js, PHP, Angular e TypeScript, e com bancos de dados
+SQL Server, PostgreSQL e MySQL, integrando Inteligência Artificial Generativa no dia a dia
+para acelerar entregas, refatorar sistemas legados e elevar a qualidade e a cobertura de testes.
 
 Meu foco é transformar processos manuais em sistemas web e dashboards que geram resultado
 mensurável em produtividade e tomada de decisão.
